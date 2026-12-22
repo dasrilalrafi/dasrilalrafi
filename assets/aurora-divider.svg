@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 18" width="900" height="18" role="presentation">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0f19" stop-opacity="0" />
+      <stop offset="20%" stop-color="#00f5d4" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#9b5de5" stop-opacity="0.95" />
+      <stop offset="80%" stop-color="#f15bb5" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00f5d4" stop-opacity="1" />
+      <stop offset="100%" stop-color="#f15bb5" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="30" y="8" width="840" height="2" rx="1" fill="url(#lineGrad)" />
+  <rect x="-140" y="6.5" width="140" height="5" rx="2.5" fill="url(#pulseBeam)">
+    <animate attributeName="x" from="-140" to="900" dur="3.6s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="450" cy="9" r="3.5" fill="#00f5d4">
+    <animate attributeName="fill" values="#00f5d4;#f15bb5;#00bbf9;#00f5d4" dur="4s" repeatCount="indefinite" />
+  </circle>
+</svg>
