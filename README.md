@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:00bbf9,70:9b5de5,100:f15bb5&height=200&section=header&text=Dasril%20Alrafi&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=%E2%9A%A1%20Full-Stack%20Web%20Developer%20%E2%80%A2%20Creative%20Software%20Builder%20%E2%9A%A1&descSize=19&descAlignY=62" width="100%" alt="Dasril Alrafi Aurora Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:00bbf9,70:9b5de5,100:f15bb5&height=200&section=header&text=Dasril%20Al%20Rafi&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=%E2%9A%A1%20Full-Stack%20Web%20Developer%20%E2%80%A2%20Creative%20Software%20Builder%20%E2%9A%A1&descSize=19&descAlignY=62" width="100%" alt="Dasril Al Rafi Aurora Header" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=740&lines=%F0%9F%91%8B+Hi+there!+I'm+Dasril+Alrafi+(@ddssrrll);%F0%9F%9A%80+Crafting+Modern+Web+Apps+with+Node.js%2C+PWA+%26+PostgreSQL;%F0%9F%94%A5+Exploring+JavaScript%2C+Java+OOP%2C+and+C%2FC%2B%2B+Engineering;%E2%9C%A8+Turning+Real-World+Problems+into+Clean+%26+Alive+Software!" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=740&lines=%F0%9F%91%8B+Hi+there!+I'm+Dasril+Al+Rafi+(@ddssrrll);%F0%9F%9A%80+Crafting+Modern+Web+Apps+with+Node.js%2C+PWA+%26+PostgreSQL;%F0%9F%94%A5+Exploring+JavaScript%2C+Java+OOP%2C+and+C%2FC%2B%2B+Engineering;%E2%9C%A8+Turning+Real-World+Problems+into+Clean+%26+Alive+Software!" alt="Typing Animation" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dasrilalrafi" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Dasril%20Alrafi-00bbf9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Dasril%20Al%20Rafi-00bbf9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/dsriell" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-@dsriell-f15bb5?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal-hero.svg" width="100%" alt="Dasril Alrafi Interactive Aurora Terminal and Tech Radar" />
+  <img src="./assets/terminal-hero.svg" width="100%" alt="Dasril Al Rafi Interactive Aurora Terminal and Tech Radar" />
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 
 ### ⚡ Tentang Saya (`whoami`)
 
-Halo! Saya **Dasril Alrafi** (`@ddssrrll`), seorang *software developer* dari Indonesia yang suka membangun aplikasi web modern yang cepat, interaktif, dan benar-benar berguna untuk kebutuhan nyata — mulai dari desain antarmuka hingga logika *backend* dan arsitektur *database*.
+Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari Indonesia yang suka membangun aplikasi web modern yang cepat, interaktif, dan benar-benar berguna untuk kebutuhan nyata — mulai dari desain antarmuka hingga logika *backend* dan arsitektur *database*.
 
 - 🏪 **Flagship Project:** **[UMKM Pintar](https://github.com/dasrilalrafi251-source/umkm-pintar)** — Aplikasi Kasir (*Point of Sale*), manajemen inventaris, laporan laba rugi otomatis, dan prediksi stok berbasis **Node.js, PWA, & PostgreSQL**.
 - 💻 **Tech Focus:** Pengembangan aplikasi **Full-Stack JavaScript (Node.js)**, **Progressive Web Apps (PWA)**, basis data relasional **PostgreSQL**, serta fondasi kuat di **Java (OOP)** dan **C / C++**.
@@ -42,7 +42,7 @@ Halo! Saya **Dasril Alrafi** (`@ddssrrll`), seorang *software developer* dari In
   <br />
 
   ```ts
-  const dasrilAlrafi = {
+  const dasrilAlRafi = {
     handle: "@ddssrrll",
     base: "Indonesia 🇮🇩",
     superpowers: ["Full-Stack Web", "PWA Offline-First", "Relational DB Design", "OOP Architecture"],
@@ -55,6 +55,7 @@ Halo! Saya **Dasril Alrafi** (`@ddssrrll`), seorang *software developer* dari In
   };
   ```
 </details>
+
 
 <p align="center">
   <img src="./assets/aurora-divider.svg" width="100%" alt="Aurora Divider" />
