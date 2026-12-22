@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Dasril Alrafi Developer Terminal and Tech Radar">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="48%" stop-color="#101829" />
+      <stop offset="100%" stop-color="#1c1033" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4">
+        <animate attributeName="stop-color" values="#00f5d4;#9b5de5;#f15bb5;#00bbf9;#00f5d4" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#9b5de5">
+        <animate attributeName="stop-color" values="#9b5de5;#f15bb5;#00bbf9;#00f5d4;#9b5de5" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#f15bb5">
+        <animate attributeName="stop-color" values="#f15bb5;#00bbf9;#00f5d4;#9b5de5;#f15bb5" dur="5s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.30" />
+      <stop offset="50%" stop-color="#9b5de5" stop-opacity="0.16" />
+      <stop offset="80%" stop-color="#f15bb5" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="leftGlow" cx="25%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#00bbf9" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="cyberGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M 26 0 L 0 0 0 26" fill="none" stroke="#00f5d4" stroke-opacity="0.065" stroke-width="1" />
+    </pattern>
+    <style><![CDATA[
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .line1 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.15s; }
+      .line2 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.6s; }
+      .line3 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.0s; }
+      .line4 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.4s; }
+      .line5 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.8s; }
+      .line6 { opacity: 0; animation: fadeIn 0.4s ease forwards 2.2s; }
+      .line7 { opacity: 0; animation: fadeIn 0.4s ease forwards 2.65s; }
+      .cursor { animation: blink 0.9s step-end infinite; }
+      .pulseDot { animation: pulse 1.8s ease-in-out infinite; }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(4px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="3" y="3" width="894" height="314" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2.4" />
+  <rect x="5" y="5" width="890" height="310" rx="16" fill="url(#cyberGrid)" />
+  <rect x="5" y="5" width="890" height="310" rx="16" fill="url(#leftGlow)" />
+
+  <!-- Animated Ambient Sparkles -->
+  <circle cx="562" cy="48" r="2" fill="#00f5d4">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="868" cy="156" r="2.2" fill="#f15bb5">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="585" cy="276" r="1.8" fill="#fee440">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="852" cy="52" r="1.8" fill="#00bbf9">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Neon Corner HUD Brackets -->
+  <path d="M 18 34 L 18 18 L 34 18" fill="none" stroke="#00f5d4" stroke-width="2.2" stroke-opacity="0.85" />
+  <path d="M 882 34 L 882 18 L 866 18" fill="none" stroke="#f15bb5" stroke-width="2.2" stroke-opacity="0.85" />
+  <path d="M 18 286 L 18 302 L 34 302" fill="none" stroke="#9b5de5" stroke-width="2.2" stroke-opacity="0.85" />
+  <path d="M 882 286 L 882 302 L 866 302" fill="none" stroke="#00f5d4" stroke-width="2.2" stroke-opacity="0.85" />
+
+  <!-- LEFT PANEL: Developer Terminal -->
+  <rect x="26" y="24" width="524" height="272" rx="13" fill="#080d1a" fill-opacity="0.94" stroke="#1e293b" stroke-width="1.5" />
+  <path d="M 26 37 Q 26 24 39 24 L 537 24 Q 550 24 550 37 L 550 56 L 26 56 Z" fill="#121b30" />
+  <line x1="26" y1="56" x2="550" y2="56" stroke="#00f5d4" stroke-opacity="0.25" stroke-width="1" />
+
+  <!-- Window Traffic Lights -->
+  <circle cx="46" cy="40" r="5.5" fill="#ff5f56" />
+  <circle cx="64" cy="40" r="5.5" fill="#ffbd2e" />
+  <circle cx="82" cy="40" r="5.5" fill="#00f5d4" />
+  <text x="288" y="44" text-anchor="middle" class="mono" font-size="11.5" fill="#cbd5e1">dasril@aurora-os: ~/ddssrrll — zsh</text>
+
+  <!-- Terminal Content -->
+  <g class="mono" font-size="12.5">
+    <g class="line1">
+      <text x="44" y="82" fill="#00f5d4" font-weight="bold">➜</text>
+      <text x="62" y="82" fill="#f15bb5">~</text>
+      <text x="78" y="82" fill="#f8fafc">npx @ddssrrll/profile --boot</text>
+    </g>
+
+    <g class="line2">
+      <text x="44" y="108" fill="#00f5d4">[★]</text>
+      <text x="78" y="108" fill="#94a3b8">Developer :</text>
+      <text x="170" y="108" fill="#ffffff" font-weight="bold">Dasril Alrafi</text>
+      <text x="280" y="108" fill="#00bbf9">(@ddssrrll)</text>
+    </g>
+
+    <g class="line3">
+      <text x="44" y="132" fill="#00f5d4">[★]</text>
+      <text x="78" y="132" fill="#94a3b8">Specialty :</text>
+      <text x="170" y="132" fill="#e2e8f0">Full-Stack Web &amp; Software Developer</text>
+    </g>
+
+    <g class="line4">
+      <text x="44" y="156" fill="#f15bb5">[★]</text>
+      <text x="78" y="156" fill="#94a3b8">Flagship  :</text>
+      <text x="170" y="156" fill="#fee440" font-weight="bold">UMKM Pintar</text>
+      <text x="266" y="156" fill="#cbd5e1">(Node.js • PWA • PostgreSQL)</text>
+    </g>
+
+    <g class="line5">
+      <text x="44" y="180" fill="#9b5de5">[★]</text>
+      <text x="78" y="180" fill="#94a3b8">Arsenal   :</text>
+      <text x="170" y="180" fill="#f15bb5">JavaScript • Java OOP • C/C++ • SQL</text>
+    </g>
+
+    <g class="line6">
+      <text x="44" y="208" fill="#00f5d4" font-weight="bold">➜</text>
+      <text x="62" y="208" fill="#f15bb5">~</text>
+      <text x="78" y="208" fill="#f8fafc">./vibe-check.sh --live</text>
+    </g>
+
+    <g class="line7">
+      <text x="44" y="232" fill="#00f5d4">&gt; Building fast, creative &amp; impactful software!</text>
+      <rect x="424" y="220" width="8" height="15" fill="#f15bb5" class="cursor" />
+    </g>
+  </g>
+
+  <!-- Terminal Bottom Status Bar -->
+  <line x1="26" y1="256" x2="550" y2="256" stroke="#1e293b" stroke-width="1" />
+  <circle cx="48" cy="276" r="4.5" fill="#00f5d4" class="pulseDot" />
+  <text x="62" y="280" class="mono" font-size="11" fill="#00f5d4" font-weight="bold">SYSTEM ACTIVE • OPEN TO COLLABORATE</text>
+
+  <!-- Mini Vector Indonesian Flag + Location -->
+  <g transform="translate(432, 269)">
+    <rect x="0" y="0" width="16" height="5.5" rx="1" fill="#ef4444" />
+    <rect x="0" y="5.5" width="16" height="5.5" rx="1" fill="#f8fafc" />
+    <rect x="0" y="0" width="16" height="11" rx="1.5" fill="none" stroke="#64748b" stroke-width="0.7" />
+  </g>
+  <text x="455" y="280" class="mono" font-size="11" fill="#cbd5e1">INDONESIA</text>
+
+  <!-- RIGHT PANEL: Animated Aurora Orbit Tech Core -->
+  <circle cx="722" cy="160" r="142" fill="url(#coreGlow)" />
+
+  <!-- Outer Rotating Dashed Cyan-Mint Ring -->
+  <g>
+    <circle cx="722" cy="160" r="108" fill="none" stroke="#00f5d4" stroke-width="1.8" stroke-opacity="0.6" stroke-dasharray="16 8 3 8" />
+    <animateTransform attributeName="transform" type="rotate" from="0 722 160" to="360 722 160" dur="22s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Middle Counter-Rotating Neon Magenta Ring -->
+  <g>
+    <circle cx="722" cy="160" r="80" fill="none" stroke="#f15bb5" stroke-width="2.2" stroke-opacity="0.7" stroke-dasharray="40 20" />
+    <animateTransform attributeName="transform" type="rotate" from="360 722 160" to="0 722 160" dur="14s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Center Monogram Core -->
+  <circle cx="722" cy="160" r="51" fill="#080d1a" stroke="url(#borderGrad)" stroke-width="2.6" />
+  <text x="722" y="157" text-anchor="middle" class="mono" font-size="22" font-weight="bold" fill="#ffffff">&lt;DA/&gt;</text>
+  <text x="722" y="176" text-anchor="middle" class="mono" font-size="10.5" font-weight="bold" fill="#00f5d4">ddssrrll</text>
+
+  <!-- 6 Floating Vibrant Tech Nodes -->
+  <!-- Top: JavaScript & Node -->
+  <g>
+    <rect x="673" y="22" width="98" height="26" rx="13" fill="#0b1120" stroke="#fee440" stroke-width="1.5" />
+    <text x="722" y="39" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#fee440">JS • Node.js</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4.5; 0,0" dur="2.8s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Top-Right: PostgreSQL -->
+  <g>
+    <rect x="782" y="80" width="92" height="26" rx="13" fill="#0b1120" stroke="#00bbf9" stroke-width="1.5" />
+    <text x="828" y="97" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#38bdf8">PostgreSQL</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,4.5; 0,0" dur="3.2s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Bottom-Right: Java OOP -->
+  <g>
+    <rect x="784" y="214" width="88" height="26" rx="13" fill="#0b1120" stroke="#ff9f1c" stroke-width="1.5" />
+    <text x="828" y="231" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#ffb703">Java OOP</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4.5; 0,0" dur="3.4s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Bottom: PWA & Web -->
+  <g>
+    <rect x="676" y="272" width="92" height="26" rx="13" fill="#0b1120" stroke="#f15bb5" stroke-width="1.5" />
+    <text x="722" y="289" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#f472b6">PWA • Web</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,4.5; 0,0" dur="3.0s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Bottom-Left: C / C++ -->
+  <g>
+    <rect x="572" y="214" width="84" height="26" rx="13" fill="#0b1120" stroke="#9b5de5" stroke-width="1.5" />
+    <text x="614" y="231" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#c084fc">C / C++</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.1s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Top-Left: HTML & CSS -->
+  <g>
+    <rect x="570" y="80" width="90" height="26" rx="13" fill="#0b1120" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="615" y="97" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#00f5d4">HTML • CSS</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,4; 0,0" dur="2.7s" repeatCount="indefinite" />
+  </g>
+</svg>
