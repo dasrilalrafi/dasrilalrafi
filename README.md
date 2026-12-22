@@ -60,16 +60,6 @@ Halo! Saya **Dasril Alrafi** (`@ddssrrll`), seorang *software developer* dari In
   <img src="./assets/aurora-divider.svg" width="100%" alt="Aurora Divider" />
 </p>
 
-### 🏆 GitHub Achievements &amp; Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dasrilalrafi251-source&theme=radical&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" width="96%" alt="GitHub Trophies" />
-</p>
-
-<p align="center">
-  <img src="./assets/aurora-divider.svg" width="100%" alt="Aurora Divider" />
-</p>
-
 ### 🛠️ Tech Stack, Bahasa &amp; Tools Andalan
 
 <div align="center">
@@ -113,10 +103,6 @@ Halo! Saya **Dasril Alrafi** (`@ddssrrll`), seorang *software developer* dari In
 
 <p align="center">
   <img height="172" src="https://streak-stats.demolab.com?user=dasrilalrafi251-source&hide_border=true&background=0B0F19&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4&sideNums=FFFFFF&currStreakNum=FEE440&sideLabels=00BBF9&dates=94A3B8" alt="GitHub Streak Stats" />
-</p>
-
-<p align="center">
-  <img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=dasrilalrafi251-source&hide_border=true&bg_color=0b0f19&color=00f5d4&line=f15bb5&point=fee440&area=true&area_color=9b5de5" alt="Contribution Activity Graph" />
 </p>
 
 <p align="center">
