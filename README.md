@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=740&lines=%F0%9F%91%8B+Hi+there!+I'm+Dasril+Al+Rafi+(@ddssrrll);%F0%9F%9A%80+Crafting+Modern+Web+Apps+with+Node.js%2C+PWA+%26+PostgreSQL;%F0%9F%94%A5+Exploring+JavaScript%2C+Java+OOP%2C+and+C%2FC%2B%2B+Engineering;%E2%9C%A8+Turning+Real-World+Problems+into+Clean+%26+Alive+Software!" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=740&lines=%F0%9F%91%8B+Hi+there!+I'm+Dasril+Al+Rafi+(@ddssrrll);%F0%9F%9A%80+Crafting+Modern+Web+Apps+with+Node.js%2C+PWA+%26+PostgreSQL;%F0%9F%93%B1+Building+Android+Apps+with+Kotlin;%F0%9F%94%A5+Exploring+JavaScript%2C+Java+OOP%2C+and+C%2FC%2B%2B+Engineering;%E2%9C%A8+Turning+Real-World+Problems+into+Clean+%26+Alive+Software!" alt="Typing Animation" />
   </a>
 </p>
 
@@ -68,6 +68,9 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
 #### 🌐 Web Development, Backend &amp; Database
 [![Web & Backend](https://skillicons.dev/icons?i=js,nodejs,postgres,html,css&theme=dark)](https://skillicons.dev)
 
+#### 📱 Mobile Development
+[![Mobile](https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark)](https://skillicons.dev)
+
 #### ⚙️ Core Programming Languages &amp; Dev Tools
 [![Core Languages & Tools](https://skillicons.dev/icons?i=java,c,cpp,git,github,vscode&theme=dark)](https://skillicons.dev)
 
@@ -78,6 +81,7 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
   <img src="https://img.shields.io/badge/Node.js-Runtime-00f5d4?style=for-the-badge&logo=nodedotjs&logoColor=black" alt="Node.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-Database-00bbf9?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/PWA-Web_App-9b5de5?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA" />
+  <img src="https://img.shields.io/badge/Kotlin-Android-7f52ff?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Java-OOP-ff9f1c?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java" />
   <img src="https://img.shields.io/badge/C%20%2F%20C++-Core-f15bb5?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C/C++" />
 </p>
@@ -104,6 +108,16 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
 
 <p align="center">
   <img height="172" src="https://streak-stats.demolab.com?user=dasrilalrafi&hide_border=true&background=0B0F19&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4&sideNums=FFFFFF&currStreakNum=FEE440&sideLabels=00BBF9&dates=94A3B8" alt="GitHub Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="./assets/aurora-divider.svg" width="100%" alt="Aurora Divider" />
+</p>
+
+### 🏙️ 3D Contribution City
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution City" />
 </p>
 
 <p align="center">
@@ -167,6 +181,16 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
     </td>
   </tr>
 </table>
+
+### 🔒 Private Project Highlight
+
+<p align="center">
+  <img src="./assets/rupeta-showcase.svg" width="100%" alt="Rupeta - Private Android App (Kotlin)" />
+</p>
+
+<p align="center">
+  <sub>🔐 Source code proyek ini bersifat <b>private</b>. Demo &amp; penjelasan teknis tersedia atas permintaan — hubungi saya via <a href="https://www.linkedin.com/in/dasrilalrafi">LinkedIn</a>.</sub>
+</p>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
