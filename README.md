@@ -15,10 +15,10 @@
   <a href="https://www.instagram.com/dsriell" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-@dsriell-f15bb5?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://github.com/dasrilalrafi251-source?tab=followers" target="_blank">
-    <img src="https://img.shields.io/github/followers/dasrilalrafi251-source?label=Followers&style=for-the-badge&logo=github&color=9b5de5&labelColor=1e1b4b" alt="GitHub Followers" />
+  <a href="https://github.com/dasrilalrafi?tab=followers" target="_blank">
+    <img src="https://img.shields.io/github/followers/dasrilalrafi?label=Followers&style=for-the-badge&logo=github&color=9b5de5&labelColor=1e1b4b" alt="GitHub Followers" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=dasrilalrafi251-source&label=Profile%20Views&color=00f5d4&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=dasrilalrafi&label=Profile%20Views&color=00f5d4&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari Indonesia yang suka membangun aplikasi web modern yang cepat, interaktif, dan benar-benar berguna untuk kebutuhan nyata — mulai dari desain antarmuka hingga logika *backend* dan arsitektur *database*.
 
-- 🏪 **Flagship Project:** **[UMKM Pintar](https://github.com/dasrilalrafi251-source/umkm-pintar)** — Aplikasi Kasir (*Point of Sale*), manajemen inventaris, laporan laba rugi otomatis, dan prediksi stok berbasis **Node.js, PWA, & PostgreSQL**.
+- 🏪 **Flagship Project:** **[UMKM Pintar](https://github.com/dasrilalrafi/umkm-pintar)** — Aplikasi Kasir (*Point of Sale*), manajemen inventaris, laporan laba rugi otomatis, dan prediksi stok berbasis **Node.js, PWA, & PostgreSQL**.
 - 💻 **Tech Focus:** Pengembangan aplikasi **Full-Stack JavaScript (Node.js)**, **Progressive Web Apps (PWA)**, basis data relasional **PostgreSQL**, serta fondasi kuat di **Java (OOP)** dan **C / C++**.
 - 🤝 **Open Collaboration:** Selalu antusias berdiskusi soal pengembangan web, solusi digitalisasi bisnis/UMKM, maupun kolaborasi proyek *open-source*!
 
@@ -89,21 +89,21 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
 ### 📊 Statistik GitHub &amp; Bahasa yang Paling Sering Digunakan
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=dasrilalrafi251-source&show_icons=true&hide_border=true&bg_color=0b0f19&title_color=00f5d4&icon_color=f15bb5&text_color=e2e8f0&ring_color=9b5de5&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasrilalrafi251-source&layout=compact&langs_count=8&card_width=420&hide_border=true&bg_color=0b0f19&title_color=00f5d4&text_color=e2e8f0" alt="Most Used Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=dasrilalrafi&show_icons=true&hide_border=true&bg_color=0b0f19&title_color=00f5d4&icon_color=f15bb5&text_color=e2e8f0&ring_color=9b5de5&count_private=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasrilalrafi&layout=compact&langs_count=8&card_width=420&hide_border=true&bg_color=0b0f19&title_color=00f5d4&text_color=e2e8f0" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dasrilalrafi251-source&theme=radical" alt="Profile Summary Graph" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dasrilalrafi&theme=radical" alt="Profile Summary Graph" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dasrilalrafi251-source&theme=radical" alt="Repos per Language" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dasrilalrafi251-source&theme=radical" alt="Most Commit Language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dasrilalrafi&theme=radical" alt="Repos per Language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dasrilalrafi&theme=radical" alt="Most Commit Language" />
 </p>
 
 <p align="center">
-  <img height="172" src="https://streak-stats.demolab.com?user=dasrilalrafi251-source&hide_border=true&background=0B0F19&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4&sideNums=FFFFFF&currStreakNum=FEE440&sideLabels=00BBF9&dates=94A3B8" alt="GitHub Streak Stats" />
+  <img height="172" src="https://streak-stats.demolab.com?user=dasrilalrafi&hide_border=true&background=0B0F19&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4&sideNums=FFFFFF&currStreakNum=FEE440&sideLabels=00BBF9&dates=94A3B8" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
@@ -114,9 +114,9 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dasrilalrafi251-source/dasrilalrafi251-source/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dasrilalrafi251-source/dasrilalrafi251-source/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/dasrilalrafi251-source/dasrilalrafi251-source/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dasrilalrafi/dasrilalrafi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dasrilalrafi/dasrilalrafi/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/dasrilalrafi/dasrilalrafi/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </p>
 
@@ -129,7 +129,7 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🏪 <a href="https://github.com/dasrilalrafi251-source/umkm-pintar">UMKM Pintar</a></h3>
+      <h3 align="center">🏪 <a href="https://github.com/dasrilalrafi/umkm-pintar">UMKM Pintar</a></h3>
       <p>Aplikasi kasir (POS), inventaris pintar, laporan laba rugi otomatis, &amp; prediksi stok berbasis web modern untuk membantu digitalisasi pelaku UMKM.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Node.js-00f5d4?style=flat-square&logo=nodedotjs&logoColor=black" />
@@ -139,7 +139,7 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">👟 <a href="https://github.com/dasrilalrafi251-source/OOP_ALASKAKI">OOP Alaskaki</a></h3>
+      <h3 align="center">👟 <a href="https://github.com/dasrilalrafi/OOP_ALASKAKI">OOP Alaskaki</a></h3>
       <p>Sistem manajemen katalog produk &amp; transaksi alas kaki yang mengimplementasikan prinsip <i>Object-Oriented Programming</i> secara terstruktur.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Java-ff9f1c?style=flat-square&logo=openjdk&logoColor=black" />
@@ -149,7 +149,7 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">☕ <a href="https://github.com/dasrilalrafi251-source/warkopcihuy">Warkop Cihuy</a></h3>
+      <h3 align="center">☕ <a href="https://github.com/dasrilalrafi/warkopcihuy">Warkop Cihuy</a></h3>
       <p>Aplikasi web kreatif dengan antarmuka responsif, navigasi mulus, dan interaksi pengguna yang dinamis.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/JavaScript-fee440?style=flat-square&logo=javascript&logoColor=black" />
@@ -158,7 +158,7 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🎯 <a href="https://github.com/dasrilalrafi251-source/project_uas_game_tebak_kata">Game Tebak Kata</a></h3>
+      <h3 align="center">🎯 <a href="https://github.com/dasrilalrafi/project_uas_game_tebak_kata">Game Tebak Kata</a></h3>
       <p>Permainan tebak kata interaktif yang dibangun dari nol dengan manajemen memori, string, dan logika algoritma.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/C_Language-00bbf9?style=flat-square&logo=c&logoColor=black" />
