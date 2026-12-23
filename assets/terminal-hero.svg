@@ -89,21 +89,21 @@
   <circle cx="46" cy="40" r="5.5" fill="#ff5f56" />
   <circle cx="64" cy="40" r="5.5" fill="#ffbd2e" />
   <circle cx="82" cy="40" r="5.5" fill="#00f5d4" />
-  <text x="288" y="44" text-anchor="middle" class="mono" font-size="11.5" fill="#cbd5e1">dasril@aurora-os: ~/ddssrrll — zsh</text>
+  <text x="288" y="44" text-anchor="middle" class="mono" font-size="11.5" fill="#cbd5e1">dasril@aurora-os: ~/dasrilalrafi — zsh</text>
 
   <!-- Terminal Content -->
   <g class="mono" font-size="12.5">
     <g class="line1">
       <text x="44" y="82" fill="#00f5d4" font-weight="bold">➜</text>
       <text x="62" y="82" fill="#f15bb5">~</text>
-      <text x="78" y="82" fill="#f8fafc">npx @ddssrrll/profile --boot</text>
+      <text x="78" y="82" fill="#f8fafc">npx @dasrilalrafi/profile --boot</text>
     </g>
 
     <g class="line2">
       <text x="44" y="108" fill="#00f5d4">[★]</text>
       <text x="78" y="108" fill="#94a3b8">Developer :</text>
       <text x="170" y="108" fill="#ffffff" font-weight="bold">Dasril Al Rafi</text>
-      <text x="288" y="108" fill="#00bbf9">(@ddssrrll)</text>
+      <text x="288" y="108" fill="#00bbf9">(@dasrilalrafi)</text>
     </g>
 
     <g class="line3">
@@ -168,7 +168,7 @@
   <!-- Center Monogram Core -->
   <circle cx="722" cy="160" r="51" fill="#080d1a" stroke="url(#borderGrad)" stroke-width="2.6" />
   <text x="722" y="157" text-anchor="middle" class="mono" font-size="22" font-weight="bold" fill="#ffffff">&lt;DA/&gt;</text>
-  <text x="722" y="176" text-anchor="middle" class="mono" font-size="10.5" font-weight="bold" fill="#00f5d4">ddssrrll</text>
+  <text x="722" y="176" text-anchor="middle" class="mono" font-size="10.5" font-weight="bold" fill="#00f5d4">dasrilalrafi</text>
 
   <!-- 6 Floating Vibrant Tech Nodes -->
   <!-- Top: JavaScript & Node -->

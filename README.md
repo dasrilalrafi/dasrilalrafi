@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=740&lines=%F0%9F%91%8B+Hi+there!+I'm+Dasril+Al+Rafi+(@ddssrrll);%F0%9F%9A%80+Crafting+Modern+Web+Apps+with+Node.js%2C+PWA+%26+PostgreSQL;%F0%9F%93%B1+Building+Android+Apps+with+Kotlin;%F0%9F%94%A5+Exploring+JavaScript%2C+Java+OOP%2C+and+C%2FC%2B%2B+Engineering;%E2%9C%A8+Turning+Real-World+Problems+into+Clean+%26+Alive+Software!" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=740&lines=%F0%9F%91%8B+Hi+there!+I'm+Dasril+Al+Rafi+(@dasrilalrafi);%F0%9F%9A%80+Crafting+Modern+Web+Apps+with+Node.js%2C+PWA+%26+PostgreSQL;%F0%9F%93%B1+Building+Android+Apps+with+Kotlin;%F0%9F%94%A5+Exploring+JavaScript%2C+Java+OOP%2C+and+C%2FC%2B%2B+Engineering;%E2%9C%A8+Turning+Real-World+Problems+into+Clean+%26+Alive+Software!" alt="Typing Animation" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@
 
 ### ⚡ Tentang Saya (`whoami`)
 
-Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari Indonesia yang suka membangun aplikasi web modern yang cepat, interaktif, dan benar-benar berguna untuk kebutuhan nyata — mulai dari desain antarmuka hingga logika *backend* dan arsitektur *database*.
+Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* dari Indonesia yang suka membangun aplikasi web modern yang cepat, interaktif, dan benar-benar berguna untuk kebutuhan nyata — mulai dari desain antarmuka hingga logika *backend* dan arsitektur *database*.
 
 - 🏪 **Flagship Project:** **[UMKM Pintar](https://github.com/dasrilalrafi/umkm-pintar)** — Aplikasi Kasir (*Point of Sale*), manajemen inventaris, laporan laba rugi otomatis, dan prediksi stok berbasis **Node.js, PWA, & PostgreSQL**.
 - 💻 **Tech Focus:** Pengembangan aplikasi **Full-Stack JavaScript (Node.js)**, **Progressive Web Apps (PWA)**, basis data relasional **PostgreSQL**, serta fondasi kuat di **Java (OOP)** dan **C / C++**.
@@ -43,7 +43,7 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
 
   ```ts
   const dasrilAlRafi = {
-    handle: "@ddssrrll",
+    handle: "@dasrilalrafi",
     base: "Indonesia 🇮🇩",
     superpowers: ["Full-Stack Web", "PWA Offline-First", "Relational DB Design", "OOP Architecture"],
     favoriteStack: {
