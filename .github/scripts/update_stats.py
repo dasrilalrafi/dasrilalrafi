@@ -318,7 +318,7 @@ def build_stats_svg(cstats: dict, astats: dict, updated_wib: str) -> str:
 
   <!-- Top Header -->
   <text x="28" y="34" class="sans" font-size="15" font-weight="800" fill="#00f5d4">⚡ LIVE GITHUB OVERVIEW &amp; STREAK</text>
-  <circle cx="648" cy="29" r="4" fill="#00f5d4" class="pulse" />
+  <circle cx="668" cy="29" r="4" fill="#00f5d4" class="pulse" />
   <text x="872" y="33" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">Auto-synced: {html.escape(updated_wib)}</text>
 
   <!-- Panel 1: Total Contributions & Activity -->
@@ -356,7 +356,7 @@ def build_stats_svg(cstats: dict, astats: dict, updated_wib: str) -> str:
 
   <text x="438" y="96" class="sans" font-size="12" font-weight="800" fill="#00f5d4">CURRENT STREAK</text>
   <text x="438" y="116" class="mono" font-size="11.5" fill="#e2e8f0">{html.escape(cstats["current_range"])}</text>
-  <text x="438" y="134" class="sans" font-size="10.5" fill="#94a3b8">Update langsung tanpa jeda cache</text>
+  <text x="438" y="134" class="sans" font-size="10.5" fill="#94a3b8">Sinkron otomatis tanpa cache</text>
 
   <line x1="332" y1="164" x2="568" y2="164" stroke="#1e293b" stroke-width="1" />
 
