@@ -107,7 +107,7 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
 </p>
 
 <p align="center">
-  <img height="172" src="https://streak-stats.demolab.com?user=dasrilalrafi&hide_border=true&background=0B0F19&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4&sideNums=FFFFFF&currStreakNum=FEE440&sideLabels=00BBF9&dates=94A3B8" alt="GitHub Streak Stats" />
+  <img height="172" src="https://streak-stats.demolab.com?user=dasrilalrafi&hide_border=true&border_radius=12&background=0B0F19&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4&sideNums=FFFFFF&currStreakNum=FEE440&sideLabels=00BBF9&dates=94A3B8" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
@@ -141,11 +141,19 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
 ### 🚀 Showcase Proyek
 
 <p align="center">
-  <img src="./assets/rupeta-showcase.svg" width="100%" alt="Rupeta - Aplikasi keuangan pribadi Android (Kotlin) bersama maskot Rupai" />
+  <img src="./assets/rupeta-showcase.png" width="100%" alt="Rupeta - Aplikasi keuangan pribadi Android (Kotlin) bersama maskot Rupai" />
 </p>
 
+<details>
+  <summary><b>📱 Klik untuk melihat tampilan layar Catat Cepat, Simulasi Alokasi, &amp; Pola Mingguan Rupeta</b></summary>
+  <br />
+  <p align="center">
+    <img src="./assets/rupeta-flows.png" width="100%" alt="Rupeta - Layar Catat Cepat, Simulasi Alokasi, dan Pola Mingguan" />
+  </p>
+</details>
+
 <p align="center">
-  <sub>🔐 <b>Rupeta</b> masih tahap pengembangan &amp; source code-nya <b>private</b>. Demo tersedia atas permintaan via <a href="https://www.linkedin.com/in/dasrilalrafi">LinkedIn</a>.</sub>
+  <sub>🔐 <b>Rupeta</b> masih tahap pengembangan &amp; source code-nya <b>private</b> (tampilan di atas menggunakan data contoh PRD 0.3). Demo tersedia atas permintaan via <a href="https://www.linkedin.com/in/dasrilalrafi">LinkedIn</a>.</sub>
 </p>
 
 <table>
