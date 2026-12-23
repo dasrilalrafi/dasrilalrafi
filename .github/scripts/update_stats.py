@@ -56,43 +56,95 @@ def fetch_json(url: str, token: str = "") -> object:
     return json.loads(fetch_text(url, hdrs))
 
 
-def parse_contributions(username: str) -> dict:
-    url = f"https://github.com/users/{username}/contributions?_={int(time.time())}"
-    raw = fetch_text(
-        url,
-        {
-            "Cookie": "tz=Asia%2FJakarta",
-            "Cache-Control": "no-cache",
-            "Pragma": "no-cache",
-            "X-Requested-With": "XMLHttpRequest",
+def parse_contributions_graphql(username: str, token: str) -> tuple[int, dict[str, int]] | None:
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          restrictedContributionsCount
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    payload = json.dumps({"query": query, "variables": {"login": username}}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "Mozilla/5.0 (GitHub-Profile-Stats-Updater)",
         },
+        method="POST",
     )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8", "ignore"))
+        cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+        total = int(cal["totalContributions"])
+        days: dict[str, int] = {}
+        for wk in cal.get("weeks", []):
+            for d in wk.get("contributionDays", []):
+                days[d["date"]] = int(d["contributionCount"])
+        print(f"GraphQL contributions fetched: total={total}, days={len(days)}")
+        return total, days
+    except Exception as exc:
+        print("GraphQL contributions fallback to HTML:", exc)
+        return None
 
-    m_total = re.search(r"(\d[\d,]*)\s+contributions?\s+in\s+the\s+last\s+year", raw)
-    total_contribs = int(m_total.group(1).replace(",", "")) if m_total else 0
 
-    # Map tooltip id -> exact integer count
-    tooltip_counts: dict[str, int] = {}
-    for tid, ttext in re.findall(r'<tool-tip[^>]*\bfor="([^"]+)"[^>]*>([^<]+)</tool-tip>', raw):
-        mc = re.search(r"(\d[\d,]*)\s+contributions?", ttext)
-        tooltip_counts[tid] = int(mc.group(1).replace(",", "")) if mc else 0
-
-    # Extract each day cell
+def parse_contributions(username: str) -> dict:
     days: dict[str, int] = {}
-    level_fallback = {0: 0, 1: 1, 2: 3, 3: 6, 4: 10}
-    for td in re.findall(r"<td\b[^>]*>", raw):
-        md = re.search(r'\bdata-date="(\d{4}-\d{2}-\d{2})"', td)
-        if not md:
-            continue
-        dt_str = md.group(1)
-        ml = re.search(r'\bdata-level="(\d)"', td)
-        lvl = int(ml.group(1)) if ml else 0
-        mid = re.search(r'\bid="([^"]+)"', td)
-        if mid and mid.group(1) in tooltip_counts:
-            cnt = tooltip_counts[mid.group(1)]
-        else:
-            cnt = level_fallback.get(lvl, 0)
-        days[dt_str] = cnt
+    total_contribs = 0
+
+    if HAS_PRIVATE_TOKEN and GITHUB_TOKEN:
+        gql_res = parse_contributions_graphql(username, GITHUB_TOKEN)
+        if gql_res is not None:
+            total_contribs, days = gql_res
+
+    if not days:
+        url = f"https://github.com/users/{username}/contributions?_={int(time.time())}"
+        raw = fetch_text(
+            url,
+            {
+                "Cookie": "tz=Asia%2FJakarta",
+                "Cache-Control": "no-cache",
+                "Pragma": "no-cache",
+                "X-Requested-With": "XMLHttpRequest",
+            },
+        )
+
+        m_total = re.search(r"(\d[\d,]*)\s+contributions?\s+in\s+the\s+last\s+year", raw)
+        total_contribs = int(m_total.group(1).replace(",", "")) if m_total else 0
+
+        tooltip_counts: dict[str, int] = {}
+        for tid, ttext in re.findall(r'<tool-tip[^>]*\bfor="([^"]+)"[^>]*>([^<]+)</tool-tip>', raw):
+            mc = re.search(r"(\d[\d,]*)\s+contributions?", ttext)
+            tooltip_counts[tid] = int(mc.group(1).replace(",", "")) if mc else 0
+
+        level_fallback = {0: 0, 1: 1, 2: 3, 3: 6, 4: 10}
+        for td in re.findall(r"<td\b[^>]*>", raw):
+            md = re.search(r'\bdata-date="(\d{4}-\d{2}-\d{2})"', td)
+            if not md:
+                continue
+            dt_str = md.group(1)
+            ml = re.search(r'\bdata-level="(\d)"', td)
+            lvl = int(ml.group(1)) if ml else 0
+            mid = re.search(r'\bid="([^"]+)"', td)
+            if mid and mid.group(1) in tooltip_counts:
+                cnt = tooltip_counts[mid.group(1)]
+            else:
+                cnt = level_fallback.get(lvl, 0)
+            days[dt_str] = cnt
 
     sorted_dates = sorted(days.keys())
     today_utc = datetime.datetime.now(datetime.timezone.utc).date()
@@ -207,18 +259,22 @@ def collect_api_stats(username: str, token: str) -> dict:
     repo_full_names: list[str] = []
 
     if HAS_PRIVATE_TOKEN:
-        repos = fetch_json("https://api.github.com/user/repos?per_page=100&affiliation=owner,collaborator", token)
+        repos = fetch_json("https://api.github.com/user/repos?per_page=100&affiliation=owner", token)
     else:
         repos = fetch_json(f"https://api.github.com/users/{username}/repos?per_page=100&type=owner", token)
 
+    total_owned_repos = 0
     if isinstance(repos, list):
         for r in repos:
-            if isinstance(r, dict) and not r.get("fork"):
-                fn = r.get("full_name", "")
-                if fn and fn.lower() != f"{username}/{username}".lower():
-                    repo_full_names.append(fn)
+            if isinstance(r, dict):
+                total_owned_repos += 1
+                if not r.get("fork"):
+                    fn = r.get("full_name", "")
+                    if fn and fn.lower() != f"{username}/{username}".lower():
+                        repo_full_names.append(fn)
 
-    for extra in EXTRA_COLLAB_REPOS:
+    extras = ["Fabverse0/ProjectUAS-Shopping"] if HAS_PRIVATE_TOKEN else EXTRA_COLLAB_REPOS
+    for extra in extras:
         if extra not in repo_full_names:
             repo_full_names.append(extra)
 
@@ -238,7 +294,8 @@ def collect_api_stats(username: str, token: str) -> dict:
             print(f"Skipping languages for {fn}: {exc}")
 
     return {
-        "public_repos": public_repos,
+        "public_repos": total_owned_repos if HAS_PRIVATE_TOKEN else public_repos,
+        "repos_label": "Total Repos" if HAS_PRIVATE_TOKEN else "Public Repos",
         "followers": followers,
         "prs": pr_count,
         "issues": issue_count,
@@ -344,7 +401,7 @@ def build_stats_svg(cstats: dict, astats: dict, updated_wib: str) -> str:
   <text x="168" y="156" class="sans" font-size="11.5" fill="#94a3b8">Hari Aktif</text>
   <text x="282" y="156" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#00f5d4">{cstats["active_days"]}</text>
 
-  <text x="42" y="182" class="sans" font-size="11.5" fill="#94a3b8">Public Repos</text>
+  <text x="42" y="182" class="sans" font-size="11.5" fill="#94a3b8">{html.escape(astats.get("repos_label", "Public Repos"))}</text>
   <text x="148" y="182" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#fee440">{astats["public_repos"]}</text>
 
   <text x="168" y="182" class="sans" font-size="11.5" fill="#94a3b8">Rekor Harian</text>
@@ -387,7 +444,10 @@ def build_stats_svg(cstats: dict, astats: dict, updated_wib: str) -> str:
 def build_languages_svg(astats: dict, updated_wib: str) -> str:
     langs: dict[str, int] = astats["languages"]
     total_bytes = sum(langs.values()) or 1
-    sorted_langs = sorted(langs.items(), key=lambda kv: kv[1], reverse=True)[:6]
+    sorted_langs = sorted(langs.items(), key=lambda kv: kv[1], reverse=True)[:8]
+    num_rows = max(3, (len(sorted_langs) + 1) // 2)
+    footer_y = 92 + num_rows * 30
+    svg_h = footer_y + 48
 
     # Stacked horizontal bar (x=28..872, width=844)
     bar_x = 28.0
@@ -435,7 +495,7 @@ def build_languages_svg(astats: dict, updated_wib: str) -> str:
     segs_joined = "\n    ".join(segments_svg)
     items_joined = "\n  ".join(items_svg)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 232" width="900" height="232" role="img" aria-label="Dasril Al Rafi Most Used Languages">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {svg_h}" width="900" height="{svg_h}" role="img" aria-label="Dasril Al Rafi Most Used Languages">
   <defs>
     <linearGradient id="lBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070b14" />
@@ -459,7 +519,7 @@ def build_languages_svg(astats: dict, updated_wib: str) -> str:
     ]]></style>
   </defs>
 
-  <rect x="3" y="3" width="894" height="226" rx="18" fill="url(#lBg)" stroke="url(#lBorder)" stroke-width="2.2" />
+  <rect x="3" y="3" width="894" height="{svg_h - 6}" rx="18" fill="url(#lBg)" stroke="url(#lBorder)" stroke-width="2.2" />
 
   <text x="28" y="34" class="sans" font-size="15" font-weight="800" fill="#00f5d4">🛠️ BAHASA PEMROGRAMAN YANG PALING SERING DIGUNAKAN</text>
   <text x="872" y="33" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">{html.escape(scope_label)}</text>
@@ -471,8 +531,8 @@ def build_languages_svg(astats: dict, updated_wib: str) -> str:
 
   {items_joined}
 
-  <rect x="28" y="182" width="844" height="32" rx="9" fill="#13112e" stroke="#7f52ff" stroke-width="1.2" />
-  <text x="450" y="202" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#d8b4fe">{html.escape(footer_note)}</text>
+  <rect x="28" y="{footer_y}" width="844" height="32" rx="9" fill="#13112e" stroke="#7f52ff" stroke-width="1.2" />
+  <text x="450" y="{footer_y + 20}" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#d8b4fe">{html.escape(footer_note)}</text>
 </svg>
 """
 
