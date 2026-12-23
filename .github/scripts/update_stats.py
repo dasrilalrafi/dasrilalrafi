@@ -7,6 +7,7 @@ import html
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 
@@ -56,8 +57,16 @@ def fetch_json(url: str, token: str = "") -> object:
 
 
 def parse_contributions(username: str) -> dict:
-    url = f"https://github.com/users/{username}/contributions"
-    raw = fetch_text(url)
+    url = f"https://github.com/users/{username}/contributions?_={int(time.time())}"
+    raw = fetch_text(
+        url,
+        {
+            "Cookie": "tz=Asia%2FJakarta",
+            "Cache-Control": "no-cache",
+            "Pragma": "no-cache",
+            "X-Requested-With": "XMLHttpRequest",
+        },
+    )
 
     m_total = re.search(r"(\d[\d,]*)\s+contributions?\s+in\s+the\s+last\s+year", raw)
     total_contribs = int(m_total.group(1).replace(",", "")) if m_total else 0
