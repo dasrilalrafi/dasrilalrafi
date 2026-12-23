@@ -128,9 +128,9 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dasrilalrafi/dasrilalrafi/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dasrilalrafi/dasrilalrafi/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/dasrilalrafi/dasrilalrafi/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/dasrilalrafi/dasrilalrafi/blob/output/github-contribution-grid-snake-dark.svg?raw=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/dasrilalrafi/dasrilalrafi/blob/output/github-contribution-grid-snake.svg?raw=true" />
+    <img alt="Contribution Grid Snake Animation" src="https://github.com/dasrilalrafi/dasrilalrafi/blob/output/github-contribution-grid-snake-dark.svg?raw=true" width="100%" />
   </picture>
 </p>
 
