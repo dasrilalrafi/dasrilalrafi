@@ -33,8 +33,9 @@
 
 Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* dari Indonesia yang suka membangun aplikasi web modern yang cepat, interaktif, dan benar-benar berguna untuk kebutuhan nyata — mulai dari desain antarmuka hingga logika *backend* dan arsitektur *database*.
 
-- 🏪 **Flagship Project:** **[UMKM Pintar](https://github.com/dasrilalrafi/umkm-pintar)** — Aplikasi Kasir (*Point of Sale*), manajemen inventaris, laporan laba rugi otomatis, dan prediksi stok berbasis **Node.js, PWA, & PostgreSQL**.
-- 💻 **Tech Focus:** Pengembangan aplikasi **Full-Stack JavaScript (Node.js)**, **Progressive Web Apps (PWA)**, basis data relasional **PostgreSQL**, serta fondasi kuat di **Java (OOP)** dan **C / C++**.
+- 📱 **In Active Development (Upcoming Flagship):** **Rupeta for Android** — Aplikasi pencatat arus uang pribadi &amp; rencana tabungan bersama maskot **Rupai** berbasis **Kotlin, Jetpack Compose, &amp; Room** *(Private Repo • PRD 0.3)*.
+- 🏪 **Public Flagship Project:** **[UMKM Pintar](https://github.com/dasrilalrafi/umkm-pintar)** — Aplikasi Kasir (*Point of Sale*), manajemen inventaris, laporan laba rugi otomatis, dan prediksi stok berbasis **Node.js, PWA, &amp; PostgreSQL**.
+- 💻 **Tech Focus:** Pengembangan aplikasi **Full-Stack JavaScript (Node.js)**, **Android Native (Kotlin &amp; Jetpack Compose)**, **Progressive Web Apps (PWA)**, **PostgreSQL**, serta **Java (OOP)** dan **C / C++**.
 - 🤝 **Open Collaboration:** Selalu antusias berdiskusi soal pengembangan web, solusi digitalisasi bisnis/UMKM, maupun kolaborasi proyek *open-source*!
 
 <details>
@@ -47,6 +48,7 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
     base: "Indonesia 🇮🇩",
     superpowers: ["Full-Stack Web", "PWA Offline-First", "Relational DB Design", "OOP Architecture"],
     favoriteStack: {
+      mobile: ["Kotlin", "Jetpack Compose", "Room"],
       frontend: ["JavaScript (ES6+)", "HTML5", "CSS3", "PWA"],
       backend: ["Node.js", "PostgreSQL"],
       systemsAndOOP: ["Java", "C", "C++"],
@@ -93,21 +95,11 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
 ### 📊 Statistik GitHub &amp; Bahasa yang Paling Sering Digunakan
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=dasrilalrafi&show_icons=true&hide_border=true&bg_color=0b0f19&title_color=00f5d4&icon_color=f15bb5&text_color=e2e8f0&ring_color=9b5de5&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasrilalrafi&layout=compact&langs_count=8&card_width=420&hide_border=true&bg_color=0b0f19&title_color=00f5d4&text_color=e2e8f0" alt="Most Used Languages" />
+  <img src="./assets/github-stats-live.svg" width="100%" alt="Dasril Al Rafi Live GitHub Stats and Streak" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dasrilalrafi&theme=radical" alt="Profile Summary Graph" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dasrilalrafi&theme=radical" alt="Repos per Language" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dasrilalrafi&theme=radical" alt="Most Commit Language" />
-</p>
-
-<p align="center">
-  <img height="172" src="https://streak-stats.demolab.com?user=dasrilalrafi&hide_border=true&border_radius=12&background=0B0F19&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4&sideNums=FFFFFF&currStreakNum=FEE440&sideLabels=00BBF9&dates=94A3B8" alt="GitHub Streak Stats" />
+  <img src="./assets/top-languages-live.svg" width="100%" alt="Dasril Al Rafi Most Used Languages" />
 </p>
 
 <p align="center">
