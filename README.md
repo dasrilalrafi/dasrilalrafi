@@ -138,13 +138,21 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
   <img src="./assets/aurora-divider.svg" width="100%" alt="Aurora Divider" />
 </p>
 
-### 🚀 Showcase Proyek Pilihan
+### 🚀 Showcase Proyek
+
+<p align="center">
+  <img src="./assets/rupeta-showcase.svg" width="100%" alt="Rupeta - Aplikasi keuangan pribadi Android (Kotlin) bersama maskot Rupai" />
+</p>
+
+<p align="center">
+  <sub>🔐 <b>Rupeta</b> masih tahap pengembangan &amp; source code-nya <b>private</b>. Demo tersedia atas permintaan via <a href="https://www.linkedin.com/in/dasrilalrafi">LinkedIn</a>.</sub>
+</p>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3 align="center">🏪 <a href="https://github.com/dasrilalrafi/umkm-pintar">UMKM Pintar</a></h3>
-      <p>Aplikasi kasir (POS), inventaris pintar, laporan laba rugi otomatis, &amp; prediksi stok berbasis web modern untuk membantu digitalisasi pelaku UMKM.</p>
+      <p align="center">Aplikasi kasir (POS), inventaris, laporan laba rugi, dan prediksi stok berbasis Node.js, PWA, dan PostgreSQL untuk membantu digitalisasi UMKM.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Node.js-00f5d4?style=flat-square&logo=nodedotjs&logoColor=black" />
         <img src="https://img.shields.io/badge/PostgreSQL-00bbf9?style=flat-square&logo=postgresql&logoColor=black" />
@@ -152,45 +160,8 @@ Halo! Saya **Dasril Al Rafi** (`@ddssrrll`), seorang *software developer* dari I
         <img src="https://img.shields.io/badge/JavaScript-fee440?style=flat-square&logo=javascript&logoColor=black" />
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">👟 <a href="https://github.com/dasrilalrafi/OOP_ALASKAKI">OOP Alaskaki</a></h3>
-      <p>Sistem manajemen katalog produk &amp; transaksi alas kaki yang mengimplementasikan prinsip <i>Object-Oriented Programming</i> secara terstruktur.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Java-ff9f1c?style=flat-square&logo=openjdk&logoColor=black" />
-        <img src="https://img.shields.io/badge/OOP_Design-f15bb5?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">☕ <a href="https://github.com/dasrilalrafi/warkopcihuy">Warkop Cihuy</a></h3>
-      <p>Aplikasi web kreatif dengan antarmuka responsif, navigasi mulus, dan interaksi pengguna yang dinamis.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/JavaScript-fee440?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/HTML5-ff595e?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-00bbf9?style=flat-square&logo=css3&logoColor=black" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎯 <a href="https://github.com/dasrilalrafi/project_uas_game_tebak_kata">Game Tebak Kata</a></h3>
-      <p>Permainan tebak kata interaktif yang dibangun dari nol dengan manajemen memori, string, dan logika algoritma.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/C_Language-00bbf9?style=flat-square&logo=c&logoColor=black" />
-        <img src="https://img.shields.io/badge/Algorithms-9b5de5?style=flat-square" />
-      </p>
-    </td>
   </tr>
 </table>
-
-### 🔒 Private Project Highlight
-
-<p align="center">
-  <img src="./assets/rupeta-showcase.svg" width="100%" alt="Rupeta - Private Android App (Kotlin)" />
-</p>
-
-<p align="center">
-  <sub>🔐 Source code proyek ini bersifat <b>private</b>. Demo &amp; penjelasan teknis tersedia atas permintaan — hubungi saya via <a href="https://www.linkedin.com/in/dasrilalrafi">LinkedIn</a>.</sub>
-</p>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
