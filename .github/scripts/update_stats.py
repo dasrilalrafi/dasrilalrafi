@@ -5,6 +5,7 @@ import datetime
 import glob
 import html
 import json
+import math
 import os
 import re
 import time
@@ -305,18 +306,97 @@ def collect_api_stats(username: str, token: str) -> dict:
     }
 
 
-def sync_3d_contrib_total(total: int) -> None:
-    if total <= 0:
-        return
-    pat = re.compile(r'(<text[^>]*class="fill-strong"[^>]*>)\d+(</text><text[^>]*>contributions</text>)')
+def build_3d_donut_group(lang_bytes: dict[str, int]) -> str:
+    total_b = sum(lang_bytes.values())
+    if total_b <= 0:
+        return ""
+    sorted_l = sorted(lang_bytes.items(), key=lambda kv: kv[1], reverse=True)
+    if len(sorted_l) > 5:
+        top_items = list(sorted_l[:5])
+        other_b = sum(v for _, v in sorted_l[5:])
+        if other_b > 0:
+            top_items.append(("other", other_b))
+    else:
+        top_items = list(sorted_l)
+
+    n = len(top_items)
+    step_y = 31.0
+    first_center_y = 130.0 - ((n - 1) * step_y) / 2.0
+
+    rects = []
+    texts = []
+    paths = []
+    a0 = 0.0
+
+    for i, (lname, bval) in enumerate(top_items):
+        col = "#444444" if lname == "other" else LANG_COLORS.get(lname, "#38bdf8")
+        # 10-step staggered fade-in matching yoshi389111
+        vals = []
+        for k in range(10):
+            v = min(1.0, max(0.0, (k - i) * 0.2))
+            vals.append("0" if v == 0 else ("1" if v >= 1 else f"{v:.1f}"))
+        anim = f'<animate attributeName="fill-opacity" values="{";".join(vals)}" dur="3s" repeatCount="1"></animate>'
+
+        cy = first_center_y + i * step_y
+        ry = cy - 10.833
+        rects.append(
+            f'<rect x="0" y="{ry:.3f}" width="21.667" height="21.667" fill="{col}" class="stroke-bg" stroke-width="1px">{anim}</rect>'
+        )
+        pct_disp = (bval / total_b) * 100.0
+        texts.append(
+            f'<text dominant-baseline="middle" x="26" y="{cy:.3f}" class="fill-fg" font-size="21.667px">{html.escape(lname)}{anim}</text>'
+        )
+
+        frac = bval / total_b
+        delta = min(frac * 2.0 * math.pi, 2.0 * math.pi - 1e-4)
+        a1 = a0 + delta
+        large_arc = 1 if delta > math.pi else 0
+
+        x0_o, y0_o = 117.0 * math.sin(a0), -117.0 * math.cos(a0)
+        x1_o, y1_o = 117.0 * math.sin(a1), -117.0 * math.cos(a1)
+        x1_i, y1_i = 65.0 * math.sin(a1), -65.0 * math.cos(a1)
+        x0_i, y0_i = 65.0 * math.sin(a0), -65.0 * math.cos(a0)
+
+        d_attr = (
+            f"M{x0_o:.3f},{y0_o:.3f}"
+            f"A117,117,0,{large_arc},1,{x1_o:.3f},{y1_o:.3f}"
+            f"L{x1_i:.3f},{y1_i:.3f}"
+            f"A65,65,0,{large_arc},0,{x0_i:.3f},{y0_i:.3f}Z"
+        )
+        paths.append(
+            f'<path d="{d_attr}" style="fill: {col};" class="stroke-bg" stroke-width="2px">'
+            f"<title>{html.escape(lname)} {pct_disp:.1f}%</title>{anim}</path>"
+        )
+        a0 = a1
+
+    return (
+        '<g transform="translate(40, 520)">'
+        f'<g transform="translate(273, 0)">{"".join(rects)}{"".join(texts)}</g>'
+        f'<g transform="translate(130, 130)">{"".join(paths)}</g>'
+        "</g>"
+    )
+
+
+def sync_3d_contrib_total(total: int, lang_bytes: dict[str, int] | None = None) -> None:
+    pat_total = re.compile(r'(<text[^>]*class="fill-strong"[^>]*>)\d+(</text><text[^>]*>contributions</text>)')
+    pat_donut = re.compile(
+        r'<g transform="translate\(40,\s*520\)"><g transform="translate\(273,\s*0\)">.*?</g><g transform="translate\(130,\s*130\)">.*?</g></g>',
+        re.DOTALL,
+    )
+    donut_svg = build_3d_donut_group(lang_bytes) if lang_bytes else ""
+
     for svg_path in glob.glob("profile-3d-contrib/*.svg"):
         with open(svg_path, "r", encoding="utf-8") as f:
             txt = f.read()
-        new_txt = pat.sub(r"\g<1>" + str(total) + r"\2", txt)
+        new_txt = txt
+        if total > 0:
+            new_txt = pat_total.sub(r"\g<1>" + str(total) + r"\2", new_txt)
+        if donut_svg:
+            new_txt = pat_donut.sub(lambda _m: donut_svg, new_txt)
         if new_txt != txt:
             with open(svg_path, "w", encoding="utf-8") as f:
                 f.write(new_txt)
-    print(f"Synced 3D contribution total to {total}")
+    print(f"Synced 3D contribution total ({total}) and language donut chart")
 
 
 def build_stats_svg(cstats: dict, astats: dict, updated_wib: str) -> str:
@@ -544,7 +624,7 @@ def main() -> None:
     cstats = parse_contributions(USERNAME)
     astats = collect_api_stats(USERNAME, GITHUB_TOKEN)
 
-    sync_3d_contrib_total(cstats["total"])
+    sync_3d_contrib_total(cstats["total"], astats["languages"])
 
     os.makedirs("assets", exist_ok=True)
     with open("assets/github-stats-live.svg", "w", encoding="utf-8") as f:
