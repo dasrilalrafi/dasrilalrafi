@@ -30,12 +30,12 @@
   <!-- Top Header -->
   <text x="28" y="34" class="sans" font-size="15" font-weight="800" fill="#00f5d4">⚡ LIVE GITHUB OVERVIEW &amp; STREAK</text>
   <circle cx="668" cy="29" r="4" fill="#00f5d4" class="pulse" />
-  <text x="872" y="33" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">Auto-synced: 25 Dec 2026, 10:42 WIB</text>
+  <text x="872" y="33" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">Auto-synced: 25 Dec 2026, 18:13 WIB</text>
 
   <!-- Panel 1: Total Contributions & Activity -->
   <rect x="24" y="48" width="276" height="178" rx="13" fill="#0b1120" fill-opacity="0.9" stroke="#1e293b" stroke-width="1.4" />
   <text x="42" y="74" class="sans" font-size="12" font-weight="700" fill="#94a3b8">TOTAL KONTRIBUSI (1 TAHUN)</text>
-  <text x="42" y="116" class="mono" font-size="38" font-weight="800" fill="#ffffff">401</text>
+  <text x="42" y="116" class="mono" font-size="38" font-weight="800" fill="#ffffff">416</text>
   <text x="132" y="112" class="sans" font-size="11.5" font-weight="700" fill="#00f5d4">public + private</text>
 
   <line x1="42" y1="132" x2="282" y2="132" stroke="#1e293b" stroke-width="1" />
@@ -90,14 +90,14 @@
     <rect x="684.0" y="188.0" width="13.7" height="10.0" rx="4" fill="url(#barNeon)" />
     <text x="690.8" y="183.0" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">10</text>
     <text x="690.8" y="214" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">A</text>
-    <rect x="703.7" y="182.0" width="13.7" height="16.0" rx="4" fill="url(#barNeon)" />
-    <text x="710.5" y="177.0" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">44</text>
+    <rect x="703.7" y="182.9" width="13.7" height="15.1" rx="4" fill="url(#barNeon)" />
+    <text x="710.5" y="177.9" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">44</text>
     <text x="710.5" y="214" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">M</text>
-    <rect x="723.3" y="186.0" width="13.7" height="12.0" rx="4" fill="url(#barNeon)" />
-    <text x="730.2" y="181.0" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">33</text>
+    <rect x="723.3" y="186.7" width="13.7" height="11.3" rx="4" fill="url(#barNeon)" />
+    <text x="730.2" y="181.7" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">33</text>
     <text x="730.2" y="214" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">J</text>
-    <rect x="743.0" y="180.5" width="13.7" height="17.5" rx="4" fill="url(#barNeon)" />
-    <text x="749.8" y="175.5" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">48</text>
+    <rect x="743.0" y="181.5" width="13.7" height="16.5" rx="4" fill="url(#barNeon)" />
+    <text x="749.8" y="176.5" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">48</text>
     <text x="749.8" y="214" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">J</text>
     <rect x="762.7" y="188.0" width="13.7" height="10.0" rx="4" fill="url(#barNeon)" />
     <text x="769.5" y="183.0" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">3</text>
@@ -110,7 +110,7 @@
     <text x="828.5" y="183.0" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">7</text>
     <text x="828.5" y="214" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">N</text>
     <rect x="841.3" y="106.0" width="13.7" height="92.0" rx="4" fill="url(#barNeon)" />
-    <text x="848.2" y="101.0" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">253</text>
+    <text x="848.2" y="101.0" text-anchor="middle" class="mono" font-size="8.5" fill="#00f5d4">268</text>
     <text x="848.2" y="214" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8">D</text>
   </g>
 </svg>
