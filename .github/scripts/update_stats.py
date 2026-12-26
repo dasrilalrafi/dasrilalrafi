@@ -238,6 +238,74 @@ def fmt_range(start: str, end: str) -> str:
     return f"{fmt_date_short(start)} - {fmt_date_short(end)}"
 
 
+def fetch_graphql_pr_issue_totals(username: str, token: str) -> tuple[int, int]:
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        pullRequests { totalCount }
+        issues { totalCount }
+        contributionsCollection {
+          totalPullRequestContributions
+          totalIssueContributions
+        }
+      }
+    }
+    """
+    payload = json.dumps({"query": query, "variables": {"login": username}}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "Mozilla/5.0 (GitHub-Profile-Stats-Updater)",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8", "ignore"))
+        u = data["data"]["user"]
+        pr_tot = max(
+            int(u.get("pullRequests", {}).get("totalCount", 0)),
+            int(u.get("contributionsCollection", {}).get("totalPullRequestContributions", 0)),
+        )
+        iss_tot = max(
+            int(u.get("issues", {}).get("totalCount", 0)),
+            int(u.get("contributionsCollection", {}).get("totalIssueContributions", 0)),
+        )
+        return pr_tot, iss_tot
+    except Exception as exc:
+        print("Warning fetching GraphQL PR/issue totals:", exc)
+        return 0, 0
+
+
+def count_private_repo_prs(repo_full_name: str, username: str, token: str) -> int:
+    try:
+        pulls = fetch_json(f"https://api.github.com/repos/{repo_full_name}/pulls?state=all&per_page=100", token)
+        if isinstance(pulls, list):
+            return sum(
+                1
+                for p in pulls
+                if isinstance(p, dict) and (p.get("user") or {}).get("login", "").lower() == username.lower()
+            )
+    except Exception:
+        pass
+    # Fallback using Contents: Read-only commit messages ("Merge pull request #N" or "(#N)")
+    pr_nums: set[str] = set()
+    try:
+        commits = fetch_json(f"https://api.github.com/repos/{repo_full_name}/commits?per_page=100", token)
+        if isinstance(commits, list):
+            for c in commits:
+                if isinstance(c, dict):
+                    msg = ((c.get("commit") or {}).get("message") or "")
+                    for m1, m2 in re.findall(r"Merge pull request #(\d+)\b|\(#(\d+)\)", msg):
+                        pr_nums.add(m1 or m2)
+    except Exception as exc:
+        print(f"Skipping private PR commit scan for {repo_full_name}: {exc}")
+    return len(pr_nums)
+
+
 def collect_api_stats(username: str, token: str) -> dict:
     user_info = fetch_json(f"https://api.github.com/users/{username}", token)
     assert isinstance(user_info, dict)
@@ -245,11 +313,18 @@ def collect_api_stats(username: str, token: str) -> dict:
     followers = int(user_info.get("followers", 0))
 
     pr_count = 0
+    public_pr_count = 0
     issue_count = 0
+    gql_prs, gql_issues = (fetch_graphql_pr_issue_totals(username, token) if token else (0, 0))
     try:
         prs = fetch_json(f"https://api.github.com/search/issues?q=author:{username}+type:pr&per_page=1", token)
         if isinstance(prs, dict):
             pr_count = int(prs.get("total_count", 0))
+        pub_prs = fetch_json(
+            f"https://api.github.com/search/issues?q=author:{username}+type:pr+is:public&per_page=1", token
+        )
+        if isinstance(pub_prs, dict):
+            public_pr_count = int(pub_prs.get("total_count", 0))
         iss = fetch_json(f"https://api.github.com/search/issues?q=author:{username}+type:issue&per_page=1", token)
         if isinstance(iss, dict):
             issue_count = int(iss.get("total_count", 0))
@@ -258,6 +333,7 @@ def collect_api_stats(username: str, token: str) -> dict:
 
     lang_bytes: dict[str, int] = {}
     repo_full_names: list[str] = []
+    private_repo_names: list[str] = []
 
     if HAS_PRIVATE_TOKEN:
         repos = fetch_json("https://api.github.com/user/repos?per_page=100&affiliation=owner", token)
@@ -269,10 +345,23 @@ def collect_api_stats(username: str, token: str) -> dict:
         for r in repos:
             if isinstance(r, dict):
                 total_owned_repos += 1
+                fn = r.get("full_name", "")
+                if r.get("private") and fn:
+                    private_repo_names.append(fn)
                 if not r.get("fork"):
-                    fn = r.get("full_name", "")
                     if fn and fn.lower() != f"{username}/{username}".lower():
                         repo_full_names.append(fn)
+
+    private_prs_sum = 0
+    if HAS_PRIVATE_TOKEN and private_repo_names:
+        for pfn in private_repo_names:
+            private_prs_sum += count_private_repo_prs(pfn, username, token)
+
+    pr_count = max(pr_count, gql_prs, public_pr_count + private_prs_sum)
+    issue_count = max(issue_count, gql_issues)
+    print(
+        f"PR totals resolved: final={pr_count} (gql={gql_prs}, search={public_pr_count}, private_repos={private_prs_sum})"
+    )
 
     extras = ["Fabverse0/ProjectUAS-Shopping"] if HAS_PRIVATE_TOKEN else EXTRA_COLLAB_REPOS
     for extra in extras:

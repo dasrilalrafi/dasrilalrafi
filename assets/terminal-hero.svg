@@ -109,7 +109,7 @@
     <g class="line3">
       <text x="44" y="132" fill="#00f5d4">[★]</text>
       <text x="78" y="132" fill="#94a3b8">Specialty :</text>
-      <text x="170" y="132" fill="#e2e8f0">Full-Stack Web &amp; Software Developer</text>
+      <text x="170" y="132" fill="#e2e8f0">Android &amp; Full-Stack Web Developer</text>
     </g>
 
     <g class="line4">
@@ -122,7 +122,7 @@
     <g class="line5">
       <text x="44" y="180" fill="#9b5de5">[★]</text>
       <text x="78" y="180" fill="#94a3b8">Arsenal   :</text>
-      <text x="170" y="180" fill="#f15bb5">JavaScript • Kotlin • Java • C/C++ • SQL</text>
+      <text x="170" y="180" fill="#f15bb5">Kotlin • JS • Python • C/C++ • SQL</text>
     </g>
 
     <g class="line6">
@@ -171,24 +171,24 @@
   <text x="722" y="176" text-anchor="middle" class="mono" font-size="10.5" font-weight="bold" fill="#00f5d4">dasrilalrafi</text>
 
   <!-- 6 Floating Vibrant Tech Nodes -->
-  <!-- Top: JavaScript & Node -->
+  <!-- Top: Kotlin & Android -->
   <g>
-    <rect x="673" y="22" width="98" height="26" rx="13" fill="#0b1120" stroke="#fee440" stroke-width="1.5" />
-    <text x="722" y="39" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#fee440">JS • Node.js</text>
+    <rect x="665" y="22" width="114" height="26" rx="13" fill="#0b1120" stroke="#7f52ff" stroke-width="1.6" />
+    <text x="722" y="39" text-anchor="middle" class="mono" font-size="10.8" font-weight="bold" fill="#c4b5fd">Kotlin • Android</text>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4.5; 0,0" dur="2.8s" repeatCount="indefinite" />
   </g>
 
-  <!-- Top-Right: PostgreSQL -->
+  <!-- Top-Right: JavaScript & Node -->
   <g>
-    <rect x="782" y="80" width="92" height="26" rx="13" fill="#0b1120" stroke="#00bbf9" stroke-width="1.5" />
-    <text x="828" y="97" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#38bdf8">PostgreSQL</text>
+    <rect x="780" y="80" width="96" height="26" rx="13" fill="#0b1120" stroke="#fee440" stroke-width="1.5" />
+    <text x="828" y="97" text-anchor="middle" class="mono" font-size="10.8" font-weight="bold" fill="#fee440">JS • Node.js</text>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,4.5; 0,0" dur="3.2s" repeatCount="indefinite" />
   </g>
 
-  <!-- Bottom-Right: Java OOP -->
+  <!-- Bottom-Right: PostgreSQL -->
   <g>
-    <rect x="784" y="214" width="88" height="26" rx="13" fill="#0b1120" stroke="#ff9f1c" stroke-width="1.5" />
-    <text x="828" y="231" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#ffb703">Java OOP</text>
+    <rect x="782" y="214" width="92" height="26" rx="13" fill="#0b1120" stroke="#00bbf9" stroke-width="1.5" />
+    <text x="828" y="231" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#38bdf8">PostgreSQL</text>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4.5; 0,0" dur="3.4s" repeatCount="indefinite" />
   </g>
 
@@ -206,10 +206,10 @@
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.1s" repeatCount="indefinite" />
   </g>
 
-  <!-- Top-Left: HTML & CSS -->
+  <!-- Top-Left: Python & Java -->
   <g>
-    <rect x="570" y="80" width="90" height="26" rx="13" fill="#0b1120" stroke="#00f5d4" stroke-width="1.5" />
-    <text x="615" y="97" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#00f5d4">HTML • CSS</text>
+    <rect x="564" y="80" width="98" height="26" rx="13" fill="#0b1120" stroke="#00f5d4" stroke-width="1.5" />
+    <text x="613" y="97" text-anchor="middle" class="mono" font-size="10.8" font-weight="bold" fill="#00f5d4">Python • Java</text>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,4; 0,0" dur="2.7s" repeatCount="indefinite" />
   </g>
 </svg>

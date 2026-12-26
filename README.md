@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:00bbf9,70:9b5de5,100:f15bb5&height=200&section=header&text=Dasril%20Al%20Rafi&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=%E2%9A%A1%20Full-Stack%20Web%20Developer%20%E2%80%A2%20Creative%20Software%20Builder%20%E2%9A%A1&descSize=19&descAlignY=62" width="100%" alt="Dasril Al Rafi Aurora Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:00bbf9,70:9b5de5,100:f15bb5&height=200&section=header&text=Dasril%20Al%20Rafi&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=%E2%9A%A1%20Android%20%26%20Full-Stack%20Web%20Developer%20%E2%80%A2%20Creative%20Software%20Builder%20%E2%9A%A1&descSize=19&descAlignY=62" width="100%" alt="Dasril Al Rafi Aurora Header" />
 </p>
 
 <p align="center">
@@ -46,12 +46,12 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
   const dasrilAlRafi = {
     handle: "@dasrilalrafi",
     base: "Indonesia 🇮🇩",
-    superpowers: ["Full-Stack Web", "PWA Offline-First", "Relational DB Design", "OOP Architecture"],
+    superpowers: ["Android Native (Kotlin)", "Full-Stack Web", "PWA Offline-First", "Relational DB Design"],
     favoriteStack: {
       mobile: ["Kotlin", "Jetpack Compose", "Room"],
-      frontend: ["JavaScript (ES6+)", "HTML5", "CSS3", "PWA"],
+      frontend: ["JavaScript (ES6+)", "React", "Tailwind CSS", "HTML5 & CSS3", "PWA"],
       backend: ["Node.js", "PostgreSQL"],
-      systemsAndOOP: ["Java", "C", "C++"],
+      systemsAndScripting: ["Python", "C", "C++", "Java"],
     },
     motto: "Make it work, make it clean, make it unforgettable 🚀"
   };
@@ -68,22 +68,23 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
 <div align="center">
 
 #### 🌐 Web Development, Backend &amp; Database
-[![Web & Backend](https://skillicons.dev/icons?i=js,nodejs,postgres,html,css&theme=dark)](https://skillicons.dev)
+[![Web & Backend](https://skillicons.dev/icons?i=js,react,tailwind,vite,nodejs,postgres,html,css&theme=dark)](https://skillicons.dev)
 
 #### 📱 Mobile Development
 [![Mobile](https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark)](https://skillicons.dev)
 
 #### ⚙️ Core Programming Languages &amp; Dev Tools
-[![Core Languages & Tools](https://skillicons.dev/icons?i=java,c,cpp,git,github,vscode&theme=dark)](https://skillicons.dev)
+[![Core Languages & Tools](https://skillicons.dev/icons?i=python,java,c,cpp,git,github,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-Android-7f52ff?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/JavaScript-ES6+-fee440?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Node.js-Runtime-00f5d4?style=for-the-badge&logo=nodedotjs&logoColor=black" alt="Node.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-Database-00bbf9?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/PWA-Web_App-9b5de5?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA" />
-  <img src="https://img.shields.io/badge/Kotlin-Android-7f52ff?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Python-Scripting-38bdf8?style=for-the-badge&logo=python&logoColor=black" alt="Python" />
   <img src="https://img.shields.io/badge/Java-OOP-ff9f1c?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java" />
   <img src="https://img.shields.io/badge/C%20%2F%20C++-Core-f15bb5?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C/C++" />
 </p>
