@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 205" width="900" height="205" role="img" aria-label="Dasril Al Rafi - Android and Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="auroraWave1" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#00f5d4">
+        <animate attributeName="stop-color" values="#00f5d4;#00bbf9;#00f5d4" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="36%" stop-color="#00bbf9" />
+      <stop offset="72%" stop-color="#9b5de5" />
+      <stop offset="100%" stop-color="#f15bb5">
+        <animate attributeName="stop-color" values="#f15bb5;#9b5de5;#f15bb5" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="auroraWave2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f15bb5" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#7f52ff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0.45" />
+    </linearGradient>
+    <style><![CDATA[
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    ]]></style>
+  </defs>
+
+  <!-- Back Subtle Wave Layer -->
+  <path d="M 0 0 L 900 0 L 900 168 Q 680 212 450 176 T 0 182 Z" fill="url(#auroraWave2)" />
+
+  <!-- Main Vibrant Aurora Wave Layer -->
+  <path d="M 0 0 L 900 0 L 900 156 Q 710 198 460 162 T 0 168 Z" fill="url(#auroraWave1)" />
+
+  <!-- Twinkling Starlight Particles -->
+  <circle cx="88" cy="42" r="2.2" fill="#ffffff">
+    <animate attributeName="opacity" values="0.15;1;0.15" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="210" cy="28" r="1.6" fill="#ffffff">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="715" cy="34" r="2.0" fill="#ffffff">
+    <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="826" cy="56" r="2.4" fill="#fee440">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="145" cy="128" r="1.8" fill="#ffffff">
+    <animate attributeName="opacity" values="0.85;0.15;0.85" dur="3.1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="774" cy="126" r="1.8" fill="#00f5d4">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.7s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Main Name & Subtitle -->
+  <text x="450" y="84" text-anchor="middle" class="sans" font-size="52" font-weight="800" fill="#ffffff" letter-spacing="0.5">Dasril Al Rafi</text>
+  <text x="450" y="124" text-anchor="middle" class="sans" font-size="18.5" font-weight="600" fill="#f8fafc">⚡ Android &amp; Full-Stack Web Developer  •  Creative Software Builder ⚡</text>
+</svg>

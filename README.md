@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:00bbf9,70:9b5de5,100:f15bb5&height=200&section=header&text=Dasril%20Al%20Rafi&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=%E2%9A%A1%20Android%20%26%20Full-Stack%20Web%20Developer%20%E2%80%A2%20Creative%20Software%20Builder%20%E2%9A%A1&descSize=19&descAlignY=62" width="100%" alt="Dasril Al Rafi Aurora Header" />
+  <img src="./assets/aurora-header.svg" width="100%" alt="Dasril Al Rafi Aurora Header" />
 </p>
 
 <p align="center">
@@ -169,5 +169,5 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:00bbf9,70:9b5de5,100:f15bb5&height=120&section=footer&text=Thanks%20for%20visiting!%20Let's%20build%20something%20awesome%20%F0%9F%9A%80&fontSize=18&fontColor=ffffff&fontAlignY=68" width="100%" alt="Aurora Footer" />
+  <img src="./assets/aurora-footer.svg" width="100%" alt="Aurora Footer" />
 </p>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 118" width="900" height="118" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" />
+      <stop offset="36%" stop-color="#00bbf9" />
+      <stop offset="72%" stop-color="#9b5de5" />
+      <stop offset="100%" stop-color="#f15bb5" />
+    </linearGradient>
+    <linearGradient id="fWave2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f15bb5" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#7f52ff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0.4" />
+    </linearGradient>
+    <style><![CDATA[
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    ]]></style>
+  </defs>
+
+  <path d="M 0 28 Q 220 -8 450 24 T 900 18 L 900 118 L 0 118 Z" fill="url(#fWave2)" />
+  <path d="M 0 38 Q 240 2 465 34 T 900 26 L 900 118 L 0 118 Z" fill="url(#fWave1)" />
+
+  <text x="450" y="84" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#ffffff">Thanks for visiting! Let's build something awesome together 🚀</text>
+</svg>
