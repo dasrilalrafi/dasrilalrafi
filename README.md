@@ -139,10 +139,10 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *Android &amp; Full-Sta
 </p>
 
 <details>
-  <summary><b>📱 Klik untuk melihat cakupan modul rilis v0.46.1 &amp; layar Catat Cepat, Simulasi Alokasi, serta Pola Mingguan Rupeta</b></summary>
+  <summary><b>📱 Klik untuk melihat cakupan modul rilis v0.46.1 &amp; layar Laporan, Catatan Rupai, Pembagian Dana, serta Arsip Saham BMRI</b></summary>
   <br />
   <p align="center">
-    <img src="./assets/rupeta-flows.png" width="100%" alt="Rupeta - Layar Catat Cepat, Simulasi Alokasi, dan Pola Mingguan" />
+    <img src="./assets/rupeta-flows.png" width="100%" alt="Rupeta v0.46.1 - Layar Laporan Bulanan, Catatan Rupai, Pembagian Dana, dan Arsip BMRI" />
   </p>
 
   - ⚡ **Catat Cepat &amp; Android Home Widget:** Input papan angka &amp; *shorthand parser* (`"Makan 18k jam 12.30"`), rekonsiliasi transaksi `Perlu dicek`, serta penanganan *self-transfer* otomatis.
