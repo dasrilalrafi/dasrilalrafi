@@ -29,20 +29,20 @@
 
   <rect x="28" y="52" width="844" height="14" rx="7" fill="#1e293b" />
   <g clip-path="url(#barClip)">
-    <rect x="28.0" y="52" width="483.0" height="14" fill="#7f52ff" />
-    <rect x="511.0" y="52" width="93.0" height="14" fill="#f15bb5" />
-    <rect x="604.0" y="52" width="69.5" height="14" fill="#00f5d4" />
-    <rect x="673.5" y="52" width="67.8" height="14" fill="#f7df1e" />
-    <rect x="741.3" y="52" width="48.3" height="14" fill="#00bbf9" />
-    <rect x="789.6" y="52" width="36.4" height="14" fill="#9b5de5" />
-    <rect x="826.0" y="52" width="30.7" height="14" fill="#ff595e" />
+    <rect x="28.0" y="52" width="484.6" height="14" fill="#7f52ff" />
+    <rect x="512.6" y="52" width="92.4" height="14" fill="#f15bb5" />
+    <rect x="605.0" y="52" width="69.8" height="14" fill="#00f5d4" />
+    <rect x="674.8" y="52" width="67.3" height="14" fill="#f7df1e" />
+    <rect x="742.1" y="52" width="48.0" height="14" fill="#00bbf9" />
+    <rect x="790.1" y="52" width="36.1" height="14" fill="#9b5de5" />
+    <rect x="826.2" y="52" width="30.5" height="14" fill="#ff595e" />
     <rect x="856.7" y="52" width="15.3" height="14" fill="#ff9f1c" />
   </g>
 
-  <circle cx="40" cy="94" r="5.5" fill="#7f52ff" /><text x="54" y="98" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">Kotlin</text><rect x="184" y="89" width="170" height="8" rx="4" fill="#1e293b" /><rect x="184" y="89" width="97.3" height="8" rx="4" fill="#7f52ff" /><text x="430" y="98" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#7f52ff">57.2%</text>
-  <circle cx="472" cy="94" r="5.5" fill="#f15bb5" /><text x="486" y="98" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">C++</text><rect x="616" y="89" width="170" height="8" rx="4" fill="#1e293b" /><rect x="616" y="89" width="18.7" height="8" rx="4" fill="#f15bb5" /><text x="862" y="98" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f15bb5">11.0%</text>
-  <circle cx="40" cy="124" r="5.5" fill="#00f5d4" /><text x="54" y="128" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">Python</text><rect x="184" y="119" width="170" height="8" rx="4" fill="#1e293b" /><rect x="184" y="119" width="14.0" height="8" rx="4" fill="#00f5d4" /><text x="430" y="128" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#00f5d4">8.2%</text>
-  <circle cx="472" cy="124" r="5.5" fill="#f7df1e" /><text x="486" y="128" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">JavaScript</text><rect x="616" y="119" width="170" height="8" rx="4" fill="#1e293b" /><rect x="616" y="119" width="13.7" height="8" rx="4" fill="#f7df1e" /><text x="862" y="128" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f7df1e">8.0%</text>
+  <circle cx="40" cy="94" r="5.5" fill="#7f52ff" /><text x="54" y="98" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">Kotlin</text><rect x="184" y="89" width="170" height="8" rx="4" fill="#1e293b" /><rect x="184" y="89" width="97.6" height="8" rx="4" fill="#7f52ff" /><text x="430" y="98" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#7f52ff">57.4%</text>
+  <circle cx="472" cy="94" r="5.5" fill="#f15bb5" /><text x="486" y="98" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">C++</text><rect x="616" y="89" width="170" height="8" rx="4" fill="#1e293b" /><rect x="616" y="89" width="18.6" height="8" rx="4" fill="#f15bb5" /><text x="862" y="98" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f15bb5">11.0%</text>
+  <circle cx="40" cy="124" r="5.5" fill="#00f5d4" /><text x="54" y="128" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">Python</text><rect x="184" y="119" width="170" height="8" rx="4" fill="#1e293b" /><rect x="184" y="119" width="14.1" height="8" rx="4" fill="#00f5d4" /><text x="430" y="128" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#00f5d4">8.3%</text>
+  <circle cx="472" cy="124" r="5.5" fill="#f7df1e" /><text x="486" y="128" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">JavaScript</text><rect x="616" y="119" width="170" height="8" rx="4" fill="#1e293b" /><rect x="616" y="119" width="13.6" height="8" rx="4" fill="#f7df1e" /><text x="862" y="128" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f7df1e">8.0%</text>
   <circle cx="40" cy="154" r="5.5" fill="#00bbf9" /><text x="54" y="158" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">C</text><rect x="184" y="149" width="170" height="8" rx="4" fill="#1e293b" /><rect x="184" y="149" width="9.7" height="8" rx="4" fill="#00bbf9" /><text x="430" y="158" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#00bbf9">5.7%</text>
   <circle cx="472" cy="154" r="5.5" fill="#9b5de5" /><text x="486" y="158" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">CSS</text><rect x="616" y="149" width="170" height="8" rx="4" fill="#1e293b" /><rect x="616" y="149" width="8.0" height="8" rx="4" fill="#9b5de5" /><text x="862" y="158" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#9b5de5">4.3%</text>
   <circle cx="40" cy="184" r="5.5" fill="#ff595e" /><text x="54" y="188" class="sans" font-size="13.5" font-weight="700" fill="#f8fafc">HTML</text><rect x="184" y="179" width="170" height="8" rx="4" fill="#1e293b" /><rect x="184" y="179" width="8.0" height="8" rx="4" fill="#ff595e" /><text x="430" y="188" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#ff595e">3.6%</text>
