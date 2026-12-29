@@ -291,16 +291,22 @@ def count_private_repo_prs(repo_full_name: str, username: str, token: str) -> in
             )
     except Exception:
         pass
-    # Fallback using Contents: Read-only commit messages ("Merge pull request #N" or "(#N)")
+    # Fallback using Contents: Read-only commit messages across up to 8 pages (800 commits)
     pr_nums: set[str] = set()
     try:
-        commits = fetch_json(f"https://api.github.com/repos/{repo_full_name}/commits?per_page=100", token)
-        if isinstance(commits, list):
+        for page in range(1, 9):
+            commits = fetch_json(
+                f"https://api.github.com/repos/{repo_full_name}/commits?per_page=100&page={page}", token
+            )
+            if not isinstance(commits, list) or not commits:
+                break
             for c in commits:
                 if isinstance(c, dict):
                     msg = ((c.get("commit") or {}).get("message") or "")
-                    for m1, m2 in re.findall(r"Merge pull request #(\d+)\b|\(#(\d+)\)", msg):
-                        pr_nums.add(m1 or m2)
+                    for num in re.findall(r"(?:Merge pull request #|melalui PR #|\bPR #|\(#)(\d+)\b", msg):
+                        pr_nums.add(num)
+            if len(commits) < 100:
+                break
     except Exception as exc:
         print(f"Skipping private PR commit scan for {repo_full_name}: {exc}")
     return len(pr_nums)

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=740&lines=%F0%9F%91%8B+Hi+there!+I'm+Dasril+Al+Rafi+(@dasrilalrafi);%F0%9F%9A%80+Crafting+Modern+Web+Apps+with+Node.js%2C+PWA+%26+PostgreSQL;%F0%9F%93%B1+Building+Android+Apps+with+Kotlin;%F0%9F%94%A5+Exploring+JavaScript%2C+Java+OOP%2C+and+C%2FC%2B%2B+Engineering;%E2%9C%A8+Turning+Real-World+Problems+into+Clean+%26+Alive+Software!" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=760&lines=%F0%9F%91%8B+Hi+there!+I'm+Dasril+Al+Rafi+(@dasrilalrafi);%F0%9F%8F%86+Creator+of+Rupeta+v0.46.1+(Kotlin+%E2%80%A2+Jetpack+Compose);%F0%9F%9A%80+Crafting+Modern+Web+Apps+with+Node.js%2C+PWA+%26+PostgreSQL;%F0%9F%94%A5+Exploring+Python%2C+Java+OOP%2C+and+C%2FC%2B%2B+Engineering;%E2%9C%A8+Turning+Real-World+Problems+into+Clean+%26+Alive+Software!" alt="Typing Animation" />
   </a>
 </p>
 
@@ -31,10 +31,10 @@
 
 ### ⚡ Tentang Saya (`whoami`)
 
-Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* dari Indonesia yang suka membangun aplikasi web modern yang cepat, interaktif, dan benar-benar berguna untuk kebutuhan nyata — mulai dari desain antarmuka hingga logika *backend* dan arsitektur *database*.
+Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *Android &amp; Full-Stack Web Developer* dari Indonesia yang membangun aplikasi *mobile* maupun web modern yang cepat, aman, dan dirancang untuk menyelesaikan masalah nyata sehari-hari.
 
-- 📱 **In Active Development (Upcoming Flagship):** **Rupeta for Android** — Aplikasi pencatat arus uang pribadi &amp; rencana tabungan bersama maskot **Rupai** berbasis **Kotlin, Jetpack Compose, &amp; Room** *(Private Repo • PRD 0.3)*.
-- 🏪 **Public Flagship Project:** **[UMKM Pintar](https://github.com/dasrilalrafi/umkm-pintar)** — Aplikasi Kasir (*Point of Sale*), manajemen inventaris, laporan laba rugi otomatis, dan prediksi stok berbasis **Node.js, PWA, &amp; PostgreSQL**.
+- 🏆 **Primary Flagship (Android — Released `v0.46.1`):** **Rupeta for Android** — Aplikasi keuangan pribadi &amp; *home screen widget* bersama maskot **Rupai**: catat cepat (`"Makan 18k jam 12.30"`), auto-catat notifikasi BCA/Livin’/GoPay secara lokal, rencana tabungan, analisis pola pengeluaran, hingga *simulator alokasi &amp; backtesting* saham BEI berbasis **Kotlin, Jetpack Compose, Room (v6), &amp; Python** *(505+ commits • 47 merged PRs • Private Personal APK)*.
+- 🏪 **Public Web Flagship:** **[UMKM Pintar](https://github.com/dasrilalrafi/umkm-pintar)** — Aplikasi Kasir (*Point of Sale*), manajemen inventaris, laporan laba rugi otomatis, dan prediksi stok berbasis **Node.js, PWA, &amp; PostgreSQL**.
 - 💻 **Tech Focus:** Pengembangan aplikasi **Full-Stack JavaScript (Node.js)**, **Android Native (Kotlin &amp; Jetpack Compose)**, **Progressive Web Apps (PWA)**, **PostgreSQL**, serta **Java (OOP)** dan **C / C++**.
 - 🤝 **Open Collaboration:** Selalu antusias berdiskusi soal pengembangan web, solusi digitalisasi bisnis/UMKM, maupun kolaborasi proyek *open-source*!
 
@@ -46,6 +46,7 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
   const dasrilAlRafi = {
     handle: "@dasrilalrafi",
     base: "Indonesia 🇮🇩",
+    flagship: "Rupeta v0.46.1 for Android (Kotlin • Jetpack Compose • Room)",
     superpowers: ["Android Native (Kotlin)", "Full-Stack Web", "PWA Offline-First", "Relational DB Design"],
     favoriteStack: {
       mobile: ["Kotlin", "Jetpack Compose", "Room"],
@@ -138,15 +139,21 @@ Halo! Saya **Dasril Al Rafi** (`@dasrilalrafi`), seorang *software developer* da
 </p>
 
 <details>
-  <summary><b>📱 Klik untuk melihat tampilan layar Catat Cepat, Simulasi Alokasi, &amp; Pola Mingguan Rupeta</b></summary>
+  <summary><b>📱 Klik untuk melihat cakupan modul rilis v0.46.1 &amp; layar Catat Cepat, Simulasi Alokasi, serta Pola Mingguan Rupeta</b></summary>
   <br />
   <p align="center">
     <img src="./assets/rupeta-flows.png" width="100%" alt="Rupeta - Layar Catat Cepat, Simulasi Alokasi, dan Pola Mingguan" />
   </p>
+
+  - ⚡ **Catat Cepat &amp; Android Home Widget:** Input papan angka &amp; *shorthand parser* (`"Makan 18k jam 12.30"`), rekonsiliasi transaksi `Perlu dicek`, serta penanganan *self-transfer* otomatis.
+  - 🔔 **Local Notification Listener &amp; 4 Pengingat Harian:** Deteksi notifikasi pembayaran *opt-in* langsung di perangkat (tanpa akses login bank/cloud) &amp; penjadwalan pengingat *offline* lintas zona waktu (WIB/WITA/WIT).
+  - 🎯 **Rencana Tabungan, Laporan Pola &amp; Maskot Interaktif *Rupai*:** Simulasi perbandingan jadwal menabung, grafik interaktif harian–tahunan, dan mode latihan *sandbox* terisolasi.
+  - 📈 **Simulasi Alokasi Investasi &amp; Engine Backtesting Saham BEI:** Pembagian profil risiko (saham, obligasi, reksa dana), *stress-test drawdown*, valuasi fundamental, serta *virtual backtesting* multi-tahun berbasis **Kotlin + Python**.
+  - 🔐 **Privasi Ketat On-Device:** Penyimpanan lokal **Room (Schema v6)** tanpa *cloud auto-backup*, penyamar nominal (*eye toggle*), dan pemblokiran *screenshot* otomatis pada layar sensitif.
 </details>
 
 <p align="center">
-  <sub>🔐 <b>Rupeta</b> masih tahap pengembangan &amp; source code-nya <b>private</b> (tampilan di atas menggunakan data contoh PRD 0.3). Demo tersedia atas permintaan via <a href="https://www.linkedin.com/in/dasrilalrafi">LinkedIn</a>.</sub>
+  <sub>✅ <b>Rupeta v0.46.1 (Personal Release APK)</b> telah rampung dibangun melalui 46 tahap pengembangan (<b>505+ commits &amp; 47 merged PRs</b>). Demi keamanan &amp; privasi pribadi, source code serta file APK tetap bersifat <b>private</b> — demo &amp; diskusi arsitektur tersedia melalui <a href="https://www.linkedin.com/in/dasrilalrafi">LinkedIn</a>.</sub>
 </p>
 
 <table>
